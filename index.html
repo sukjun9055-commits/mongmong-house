@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffdbad">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon-192.png">
+<title>몽실하우스 · 내 곁의 작은 친구</title>
+  <script type="module" crossorigin src="./assets/index-jSvit2Ml.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DNFdzhyf.css">
+</head>
+<body>
+<main id="game" aria-label="몽실하우스">
+<div id="room"><div id="furnishings"></div></div><div id="motes"></div><div id="weather"></div>
+<div id="floorMess"></div><div id="decor"></div><div id="vitals"></div>
+<div id="shade"></div>
+<header id="top"></header>
+<div id="bubble" role="status" aria-live="polite"></div>
+<div id="floor"></div>
+<button id="pet" aria-label="친구와 인사하기">
+<canvas id="rig" width="564" height="564"></canvas>
+<img id="flat" alt="" hidden draggable="false">
+<i id="cue"></i>
+</button>
+<div id="props"></div><div id="effects"></div>
+<section id="action" aria-label="지금 할 수 있는 일"></section>
+<nav id="dock" aria-label="우리 집"></nav>
+<div id="overlay" hidden></div>
+<div id="toast" role="status"></div>
+</main>
+<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("./sw.js").catch(()=>{})}</script>
+</body>
+</html>
